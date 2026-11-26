@@ -77,8 +77,8 @@ node_modules/
 # =========================
 # Secrets / Config local
 # =========================
-secrets.json
-appsettings.json
+.local-secrets/
+
 
 # =========================
 # Entity Framework
@@ -120,8 +120,4 @@ _ReSharper*/
 # Others
 # =========================
 *.cache
-/dotnet/VirtualBuddy_LUFM/VirtualBuddy.Api/appsettings.json
-/dotnet/VirtualBuddy_LUFM/*.md
-/dotnet/VirtualBuddy_LUFM/GEMINI.md
-/dotnet/VirtualBuddy_LUFM/VirtualBuddy.Api/password-recovery.settings.example.json
-/dotnet/VirtualBuddy_LUFM/VirtualBuddy.Api/appsettings.Development.json
+
